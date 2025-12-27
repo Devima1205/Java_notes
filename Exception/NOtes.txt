@@ -1,0 +1,9 @@
+Exception Handling:(runtime error)
+An exception is an unwanted or unexpected event that occurs during program execution.
+Ex:divide by zero,file not found,array index out of bounds.
+Exception handling keywords:
+try - code that may cause an exception
+catch - handles the exception
+finally - Executes always(cleanjp code)
+throw - Explicitly throw and exception
+throws - Declare exceptions

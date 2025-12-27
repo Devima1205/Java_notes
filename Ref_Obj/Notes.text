@@ -1,0 +1,75 @@
+Referenct Type -> The type of the varibale
+Object Type -> The type of the actual object created in memory
+
+1.Reference Type:
+The reference type is the class or interfac name used to declare the variable.
+example: Animal a; -> a is a reference variable.Its reference type is Animal
+What methods you can call,What variables you can access
+
+2.Object Type:
+The objecct type is the actual class of the object created using new.
+Animal a = new Dog();
+new Dog() -> object type is Dog
+a -> reference type is Animal
+The object type decides:
+which overridden method will run
+the actual behaviour at runtime(based on runtime polymorphism)
+
+At Compile time -> compiler checks reference type(Animal)
+Compile time= when java program is checked before running
+syntex errors,missing semicolon,wrong variable type,method exists or not ,whether you can access that method,whether the refrence type allows the call
+These above all check at the compile time.If there is any error - program will NOT run.
+
+At runtime -> JVM checks object type(Dog) and calls Dog's version
+RunTime = When the program is actually running.
+At runtime,java decides:
+Which ovverriden method to exectue.
+what object you created.
+actual program behaviour
+runtime exceptions(NullPointerException)  these happen at run time.
+
+Difference between both
+-----------------------------------------------------------------------------------------
+Feature                  Reference Type                Object Type
+-----------------------------------------------------------------------------------------
+When used?             Compile-time                     runtime
+Controls               What methods you can             which method actually executes         
+                       call.
+Example                Animal a                          new Dog()
+Allows                 Only parent class                 Overridden methods from child
+                       members.                         
+-----------------------------------------------------------------------------------------
+
+For example:
+if you declare one method name sound() this method is inside the parent class and also a child class so you create an refrence 
+variable for parent class and create a object for child class.now you create an refrence right? parent class have one method name
+that is sound and child class have two method sound and something like eat. now you can call only sound use a parent class reference type
+but you can't call the child class eat method.because you're reference type is your parent class.if you call the sound method using parent class 
+reference type but at the run time it will executes the object type method.
+
+There are two types Upcasting and Downcasting:
+Upcasting is like a reference type.
+Upcasting = parent reference pointing to child object
+same as reference type. Animal a = new Dog();
+Animal a -> reference type, new Dog() -> object type.
+
+Downcasting:
+Coverting Parent reference back to child reference.
+
+Animal a = new Dog();//upcast
+Dog d = (Dog) a;//downcast
+a.guard();now allowed
+
+but Downcasting is dangerous -> If the object is NOT actually a Dog,it will throw:ClassCasteException
+Example of ERROR:
+Animal a = new Animal();
+Dog d = (Dog) a;// X Error: cannot downcast because the reference type and the objetct type is same.object type is a animal not an dog. 
+
+we use this reference type and object type because we want runtime polymorphism(Method overriding).
+
+Final Answer(Most Simple):
+We use Animal reference:because we want to write general code that works for All animals.
+we Creating Dog bject:because we want Dog's behaviour at runtime.
+
+Reference = general
+Object = specific behaviour

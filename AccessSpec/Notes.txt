@@ -1,0 +1,20 @@
+public - accessible from anywhere(same class,same package,another package).maximum visibility.
+protected - accessible within:same class,same package,child classes even in different packages.not accessible in non-child classes of other packages.
+default - accessible only within:same class,same package,not accessible from another package.This is package-private.
+private-accessible only inside the same class.not accessible in:same package,child classes,other packages.
+---------------------------------------------------------------------------------------------------------------------------
+Modifier          same class             same package       differnt package(non-child)      different package(Child)
+---------------------------------------------------------------------------------------------------------------------------
+public              yes                     yes                    yes                             yes
+protected           yes                     yes                     no                             yes
+default             yes                     yes                     no                              no
+private             yes                      no                     no                              no
+---------------------------------------------------------------------------------------------------------------------------
+
+Modifer                        like                                 Meaning
+-----------------------------------------------------------------------------------------------------------------------------
+public                    Main gate                      anyone can enter
+protected                 door inside house              family+relative(Child classes)allowed
+default                   society area                   only people in same colony(Same package)
+private                   bedroom                        only you
+------------------------------------------------------------------------------------------------------------------------------

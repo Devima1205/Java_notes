@@ -1,0 +1,25 @@
+1.Using == (Reference Comparison):
+Checks whether two references point to the same object in memory,not the content.
+when to use:
+To check same memory location
+Rarely used for logical Comparison
+2.Using .equals()(content comparison):
+compares actual data inside the object
+important:
+Many classes(String,Integer,etc..)already override equals()
+For custom classes,you must override it.
+3.compareTo()(Ordering Objects):
+Used to sort or order objects . It Returns:
+0 -> equal
+Positive -> current object is greater
+Negative -> current object is smaller
+4.Comparator(External comparison ligc):
+used when:
+you can't modify the class
+you want multiple comparison rules
+
+Real-world Example:
+ATM card:
+== -> same physical card
+.equals() -> Same card number
+.compareTo() -> Compare balance or expiry date

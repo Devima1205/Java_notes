@@ -1,0 +1,5 @@
+Lamda Expression:
+A lamda Expression in java is a short way to write a function(method)without name.It is mainly used to implement functional intefaces(interfaces with only one abstract method)
+Syntax:
+(parameters) -> expression or (parameters) -> {statements}
+ex: (a,b) -> a+b

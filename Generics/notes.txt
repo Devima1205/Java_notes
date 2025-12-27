@@ -1,0 +1,55 @@
+Generics allow you to ccreae classes,methods and interfaces that can work with any data type(string,integer,yourclass,etc.)in a type-safe way.
+why we use generics?
+Avoid code duplication
+incease type safety - errors are caught at compile time
+no need to cast objects
+works with collections like ArrayList,HashMap,etc.
+
+Example without generics(old style):
+ArrayList list = new ArrayList();
+list.add("Hello");
+list.add(10);//allowed,but wrong type
+String s = (String) list.get(0);//must cast
+Problem:you can insert anything (Strings,integers) - can cause runtime errors.
+
+Example with Generics
+ArrayList<String>list=new ArrayList<>();
+list.add("Hello");
+list.add("World);
+//No need to cast
+String s = list.get(0);
+Only string allowed
+Type-safe,compile-time checking
+No casting required
+
+Why collection need wrpperclass?
+because collections are designed to store objects.not raw primitive values.
+But how does primitive work with generics?
+java uses autoboxing:
+automatically converts primitive - object
+Ex:
+List<Integer> list = new ArrayList<>();
+list.add(10); // 10 is primitive int
+java converts it automatically:
+int 10 -> Integer.valueof(10).so it becomes an object.this is called autoboxing.
+
+In simple answer : genrics only works with objects.
+
+Why generics store objects only?
+Because generics were built on top of collections,and collections store objects,not raw values.
+
+Why collections store only objects?
+collections like ArrayList,HashMap,set,were created before java had generics.
+At that time,everything was stored as Object type.Primitive types(int,float,double)are not objects.They don't have methods or behaviour.
+Generics = works with objects,not primitives
+why objects?because object is empty it is null.
+
+Difference between 0 and null:
+in primitive types default value is 0.O means value is zero.it means the primitive type have value that is zero.so it has value not empty.
+null means there is No Value at all.
+real world Example
+0 - means free item
+null - price not entered 
+if everything became 0 -> you will think all items are free.
+use 0 when you want ZERO.
+Use null when you want NOTHING.

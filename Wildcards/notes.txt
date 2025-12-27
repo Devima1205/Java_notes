@@ -1,0 +1,16 @@
+whildCard:
+A whildCard is represented by ? in gerics. it means "unknown type"
+Example: List<?>List -> this means: the list can hold objects of some type.but we don't know what that type is.
+Types of whildCard:
+1.Unbounded Whildcard - ?
+used when you don't care about the type.
+you can read only(as Object),not write.
+Syntax:List<?> list;
+2.Upper-Bounded Whildcard - ? extends T
+accepts T or any of its subclasses.
+Good for reading,not safe for writing.
+syntx:List<? extends Number>list;
+3.Lower-Bounded Whildcard - ? super T
+Accepts T or any of its superclasses.
+Good for writing,reading gives Object.
+Syntax:List<? super Integer>list;

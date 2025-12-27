@@ -1,0 +1,10 @@
+A nested interface is an inteface declared inside a class or  another inteface.It is used logically group related behaviour.we implement is using
+OuterClass.InnerInterface.java collections use nested interfaces like Map.Entry.
+why do we use nested interface?
+To group related things together
+to define a rule that only make sense inside that class
+Example in real life:
+Car company has:
+Car body
+Engine
+Engine rules belong inside the car,not outside.

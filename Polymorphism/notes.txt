@@ -1,0 +1,26 @@
+Polymorphism means one entity behaving in many forms.In java,it allows the same method name to perform different actions 
+depending on the object that is calling it.
+
+Polymorphism in java is the ability of a method or object to take many forms.it allows the same method name to behave 
+differently depending on context.
+ 
+poly-many,morph-forms.it increases flexibility and reusability in object-oriented programming.
+
+Types of Polymorphism:
+1.Compile-Time Polymorphism(static Polymorphism)-also called method overloading
+  The method to be executed is decided during compile time.
+  Methods have:same name and different parameters(type,number or order).behave differently based on arguments and returntype.
+2.Runtime Polymorphism(Dynamic Polymorphism)-also called method Overloading.
+  The method to be executed is decided during runtime.
+  Happens When:A child class overrides a parent class method.Call is made using a parent reference but object is child.
+  Jvm decides at runtime which version to call.
+
+why Polymorphism increases flexibility?
+ flexibility means:Your code easily change its behaviour depending on the object.
+ This mainly comes from runtime Polymorphism(method overloading)
+why Polymorphism increases Reusability?
+  Reusability means:You write less code and reuse the same method name for multiple purposes.
+  This mainly comes from compile-time Polymorphism(method overloading)
+
+Both types of Polymorphism help both properties but runtime Polymorphism mostly increases flexibility and compile time Polymorphism
+mostly increases reusability.

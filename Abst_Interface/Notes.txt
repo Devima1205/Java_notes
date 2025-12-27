@@ -1,0 +1,26 @@
+Abstract Class:
+keyword:Abstract
+can have:abstract methods,concrete methods,variables with values,constructor ,static methods,final methods
+what problem they solve?
+Normal class is not enough when:
+you want some common rules for all child classes
+you want common behaviour but some methods differ
+you want polymorphism:parent reference,child object
+This is when abstract class and interface come.
+Real world ex:
+All cars have:
+4 wheels,engine,can start - but how they start is different
+maruti - key,tesla-button,BMW- voice so wat do we do? create an abstract class car.provides common behaviour.forces child classes to implement required methods
+common behaviour: Wheels() is same for All cars - write once in parent.
+Different behaviour:start() is different - child must implement
+another ex:abstract class = template,child class = actual product
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+Interface:
+keyword:interface
+can have:abstract methods,default methods,static methods,variables,but no constructor.
+A class can implement multiple interfaces this supports multiple inheritance.
+ex: A contract/rule:
+Drivable interface - anything that can be driven (Car,bus,bike)must follow rules:start(),stop()
+another Ex: Tesla car:
+a car and also electric.we inherit both car class and electric class.normal inheritance we can't do it.but interfaces we can do it.
+---------------------------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,23 @@
+Copying means creating another object with the same data as the original object.
+Two types: shallow copy,deep copy
+shallow copy:
+A shallow copy creates a new object,but it copies only reference of nested objects,not the actual objects.
+Both objects point to the same memory location for inner objects.    
+What is nested objects?
+Nested object means one object is used as a variable inside another object.it is like one structure inside another structure in C,but in java it is accessed using a reference.
+Nested structure in C:
+struct Address{
+    char city[20];
+};
+struct Student{
+    int id;
+    struct Address addr;//nested structure
+};
+Nested Object in Java:
+class Address{
+    String city;
+}
+class Student{
+    int id;
+    Address address;//nested object
+}

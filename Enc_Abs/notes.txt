@@ -1,0 +1,22 @@
+Encapsulation:
+Encapsulation means wrappping data(variables) and code(methods) into a single unit.usually a class,and restricting direct access
+using access modifiers.
+Key Point:
+it hides the internal data using private varibales and exposes it using public getters/setters.
+
+Abstraction:
+Abstraction means showing only the necessary information to the user and hiding the internal implementation.
+keyPoint:
+Focuse on what the object does,not how it does.
+------------------------------------------------------------------------------------------------------
+Feature                    Encapsulation                               Abstraction
+-------------------------------------------------------------------------------------------------------
+Meaning                Hiding data using private variables       Hiding complexity & showing only features
+Focus                  How to protect data?                      How to simplify usage?
+Achieved using         classes,private variables,                Abstract classes,interfaces
+                       getters/setters.
+Hides                  Data                                      implementation details
+Goal                   security                                  simplicity
+--------------------------------------------------------------------------------------------------------
+Encapsulation = Data Hiding(protect the variables)
+Abstraction   = implementation Hiding(hide the internal working)

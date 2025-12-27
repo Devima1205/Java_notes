@@ -1,0 +1,72 @@
+Object Class Methods:
+toString() Method:
+toString() is a built-in method in the Object class,which means every class in java has this method.
+Purpose:
+To return a string representation of an object.
+Default Behaviour:
+If you don't override it,java prints something like:
+ClassName@Hascode
+Example:
+Student@1a2b3c
+why do we override toString()?
+To make the object print meaningful output instead of random hash codes.
+It is automatically called when you print an object.
+Real-life Example:
+when you ask someone,"Tell Me about yourself",they give a clear description - this is like overriding toString().
+-----------------------------------------------------------------------------------------------------------------------
+finalize():
+finalize() is a method of the object class that java calls just before an objecct is destroyed by Garbage Collector(GC).
+finalize() is a method that JVM calls before Garbage collectiong an object,used for cleanup operations,but deprecated because of unreliable execution.
+JVM calls finalize() automatically before destroying the object.It is not guranteed that finalize() will run immediately.
+why finalize() is deprecated?
+=>It is unpredictable.
+=>May not execute at all.
+=>it slows down Garbage collectiong.
+=>Better options exist(like try-with-resources).
+Interview Tip:
+if someone asks:
+"is finalize() guranteed to execute?"
+answer:
+No.java does not gurantee that finalize() will run
+---------------------------------------------------------------------------------------------------------------------------------
+hascode():
+hascode() is a method in the object class that returns an integer value(hash value)for an object.
+This is used mainly in hash-based collections like:
+HashMap
+HashSet
+LinkedHashMap
+Hashtable
+why do we need hashcode()?
+Because these collections store items in buckets using a hash value.
+hashcode()->first find the bucket
+equals()->then confirm the exact object.
+so:
+hashcode()->fast search
+equals()->final match
+togehter they make searching very fast (O(1)).
+
+
+If we don't override hascode,equals returns false? No.equals() will still return true if you override equals correctly.
+But the problem is:
+hashCode will be different
+collections will behave incorrectly
+Duplicates may appear. If you override equals() you must override hashcode().
+equals()-> checks logical equality
+hashcode()->ensures equal objects have same hash bucket.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+instanceOf:
+instanceOf is an operator used to check whether an objecct belongs to a particular class or interface.
+syntax:
+object instanceOf ClassName
+returns:true->If the object is an instance of that class,false->otherwise
+getClass():
+getClass is a method of the Object class.Every class in java inherits it.It returns the runtime class of an object.
+syntax:obj.getClass()
+why do we use it?
+To check whether two objects are exactly the same class.
+instance of and getclass does the same thing right?No.Thye seem similar but they are NOT the same.
+Difference:
+instanceof = "Is the object of this type OR its child type?"
+Real world ex:"Is this person a Human?" yes - even if tehy are a student,teacher,engineer(subclasses).
+getClass = "is the object EXACTLY this class,not paretn or child?"
+
